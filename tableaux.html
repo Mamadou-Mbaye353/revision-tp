@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tableaux de Référence</title>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background-color: #2c3e50;
+        color: white;
+      }
+      tr:nth-child(even) {
+        background-color: #f2f2f2;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mes Tableaux de Référence</h1>
+    <nav>
+      <a href="index.html" title="retour à l'accueil">Retour à l'Accueil</a>
+      <a href="reseaux.html" title="retour aux reseaux">Retour aux reseaux</a>
+      <a href="ressources.html" title="retour aux ressources"
+        >Retour aux ressources</a
+      >
+      <a href="formulaires.html" title="formulaires">Aller aux formulaires</a>
+      <a href="medias.html" title="medias">Aller aux medias</a>
+      <a href="index-semantique.html" title="index-semantique"
+        >Aler à index-semantique</a
+      >
+    </nav>
+    <section id="tableau-protocoles">
+      <h2>Les Protocoles Réseaux</h2>
+      <table>
+        <caption>
+          Protocoles et modéle OSI
+        </caption>
+        <thead>
+          <tr>
+            <th>Protocole</th>
+            <th>Couche OSI</th>
+            <th>Port</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTTP</td>
+            <td>Couche 7--Application</td>
+            <td>
+              TCP <strong>80</strong> (HTTP)/TCP <strong>443</strong> (HTTPS)
+            </td>
+            <td>Transfert de page web entre client et serveur</td>
+          </tr>
+          <tr>
+            <td>DNS</td>
+            <td>Couche 7--Application</td>
+            <td>UDP/TCP <strong>53</strong></td>
+            <td>Résolution de noms de domaine (adresses IP)</td>
+          </tr>
+          <tr>
+            <td>TCP</td>
+            <td>Couche 4--Transport</td>
+            <td>Aucun port propre (il porte les ports)</td>
+            <td>Transport fiable, orienté connexion (3-way handshake)</td>
+          </tr>
+          <tr>
+            <td>IP</td>
+            <td>Couche 3--Réseau</td>
+            <td>Aucun</td>
+            <td>Addressage et routage des paquets entre réseaux</td>
+          </tr>
+          <tr>
+            <td>OSPF</td>
+            <td>Couche 3--Réseau</td>
+            <td>Aucun (protocole IP n°<strong>89</strong>)</td>
+            <td>
+              Protocole de routage dynamique interne(IGP, algorithme Dijkstra)
+            </td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">5 protocoles répertoriés</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+    <section id="tableau-equipements">
+      <h2>Les Equipements Réseaux</h2>
+      <table>
+        <colgroup>
+          <col style="width: 200px" />
+          <col style="width: 100px" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th colspan="4">Equipements de couche 1 &amp; 2</th>
+          </tr>
+          <tr>
+            <th>Equipement</th>
+            <th>Couche OSI</th>
+            <th>Role</th>
+            <th>Vitesse</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hub</td>
+            <td>Couche 1</td>
+            <td>Diffusee le signale à tous les ports</td>
+            <td>10 - 100 Mbps</td>
+          </tr>
+          <tr>
+            <td>Switch</td>
+            <td rowspan="2">couche 2</td>
+            <td>
+              Interconnecte plusieurs équipements dans un réseau local (LAN)
+            </td>
+            <td>100 Mbps - 10 Gbps</td>
+          </tr>
+          <tr>
+            <td>Pont</td>
+            <td>
+              Relie deux segments de réseau (souvent de meme technologie) et
+              filtre le trafic entre eux selon les adresses MAC
+            </td>
+            <td>10 à 100 Mbps</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Total:3 équipements</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+    <section id="tableau-notes">
+      <h2>Mon Relevé de Notes</h2>
+      <table>
+        <caption>
+          Bulletin de notes
+        </caption>
+        <thead>
+          <tr>
+            <th>Matiére</th>
+            <th>Note /20</th>
+            <th>Appréciation</th>
+            <th>Mention</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Anglais</td>
+            <td>13,5</td>
+            <td>Assez-Bien</td>
+            <td>Assez-Bien</td>
+          </tr>
+          <tr>
+            <td>TEC</td>
+            <td>11</td>
+            <td>Passable</td>
+            <td>Passable</td>
+          </tr>
+          <tr>
+            <td>Algorithme</td>
+            <td>16,5</td>
+            <td>Trés-Bien</td>
+            <td rowspan="3">Trés-Bien</td>
+          </tr>
+          <tr>
+            <td>Réseau</td>
+            <td>17</td>
+            <td>Trés-Bien</td>
+          </tr>
+          <tr>
+            <td>Traitement de signal</td>
+            <td>19,5</td>
+            <td>Trés-Bien</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Moyenne = 15,07</td>
+            <td>Bien</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </body>
+</html>

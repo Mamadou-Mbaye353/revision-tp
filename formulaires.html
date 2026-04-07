@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulaire d'Inscription</title>
+  </head>
+  <body>
+    <h1>Formulaire d'Inscription Étudiant</h1>
+    <nav>
+      <a href="index.html" title="retour à l'accueil">Retour à l'accueil</a>
+      <a href="reseaux.html" title="retour aux réseaux">Retour aux réseaux</a>
+      <a href="ressources.html" title="retour aux ressources"
+        >Retour aux ressources</a
+      >
+      <a href="tableaux.html" title="retour aux tableaux"
+        >Retour aux tableaux</a
+      >
+      <a href="medias.html" title="medias">Aller aux medias</a>
+      <a href="index-semantique.html" title="index-semantique"
+        >Aler à index-semantique</a
+      >
+    </nav>
+    <form action="#" method="post">
+      <section id="informations-personnelles">
+        <h2>Informations Personnelles</h2>
+        <label for="prenom">Prénom</label>
+        <input
+          type="text"
+          id="prenom"
+          name="prenom"
+          required
+          placeholder="Entrez votre Prénom"
+          autofocus
+        /><br /><br />
+        <label for="nom">Nom</label>
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          required
+          placeholder="Entrez votre Nom"
+        /><br /><br />
+        <label for="mail">E-mail</label>
+        <input type="email" id="mail" name="mail" required /><br /><br />
+        <label for="telephone">Numéro de téléphone</label>
+        <input
+          type="tel"
+          id="telephone"
+          name="telephone"
+          required
+          placeholder="+221 XX XXX XX XX"
+          pattern="[0-9]{9}"
+          title="Exactement 9 chiffres"
+        /><br /><br />
+        <label for="date">Date de naissance</label>
+        <input type="date" id="date" name="date" required /><br /><br />
+        <label for="age">Âge</label>
+        <input
+          type="number"
+          id="age"
+          name="age"
+          min="16"
+          max="35"
+          required
+        /><br /><br />
+        <label for="password">Mot de passe</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+        /><br /><br />
+        <label for="confirm-password">Confirmer le mot de passe</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirm-password"
+          required
+        /><br /><br />
+      </section>
+      <section id="informations-academiques">
+        <h2>Informations Académiques</h2>
+
+        <label for="niveau-etude">Niveau d'etude</label>
+        <select id="niveau-etude" name="niveau-etude">
+          <option value="">-- Choisir --</option>
+          <option value="licence 1">Licence 1</option>
+          <option value="licence 2">Licence 2</option>
+          <option value="licence 3">Licence 3</option>
+          <option value="master 1">Master 1</option></select
+        ><br /><br />
+
+        <label for="filiere">Filière</label>
+        <select id="filiere" name="filiere">
+          <option value="">-- Choisir --</option>
+          <option value="system reseau et telecommunication">
+            Système réseau et télécommunication
+          </option>
+          <option value="developpement d'application et d'administration">
+            Développement d'application et d'administration
+          </option>
+          <option value="gestion">Gestion</option></select
+        ><br /><br />
+
+        <label for="presentiel">Présentiel</label>
+        <input type="radio" id="presentiel" name="regime" value="presentiel" />
+        <label for="a-distance">À distance</label>
+        <input type="radio" id="a-distance" name="regime" value="a-distance" />
+        <label for="hybride">Hybride</label>
+        <input
+          type="radio"
+          id="hybride"
+          name="regime"
+          value="hybride"
+        /><br /><br />
+
+        <label for="reseau">Réseau</label>
+        <input type="checkbox" id="reseau" name="reseau" />
+        <label for="algorithme">Algorithme</label>
+        <input type="checkbox" id="algorithme" name="algorithme" />
+        <label for="traitement-de-signal">Traitement de signal</label>
+        <input
+          type="checkbox"
+          id="traitement-de-signal"
+          name="traitement-de-signal"
+        />
+        <label for="anglais">Anglais</label>
+        <input type="checkbox" id="anglais" name="anglais" /><br /><br />
+      </section>
+      <section id="profil-et-message">
+        <h2>Mon Profil</h2>
+        <label for="linkedin">Lien linkedIn</label>
+        <input
+          type="url"
+          id="linkedin"
+          name="linkedin"
+          placeholder="https://www.exemple.com"
+          required
+        /><br /><br />
+        <label for="photo">Photo de profil</label>
+        <input type="file" id="photo" name="photo" required /><br /><br />
+        <label for="color">Couleur favorite</label>
+        <input type="color" id="color" name="color" required /><br /><br />
+        <label for="niveau-reseau">Niveau en réseau</label>
+        <input
+          type="range"
+          id="niveau-reseau"
+          name="niveau-reseau"
+          min="0"
+          max="10"
+          value="8"
+        /><br /><br />
+        <label for="presentation">Présentation personnelle</label><br />
+        <textarea
+          id="presentation"
+          name="presentation"
+          rows="5"
+          placeholder="Présente-toi ici"
+          required
+        ></textarea
+        ><br /><br />
+        <label for="recherche">Rechercher une Matiére</label>
+        <input
+          type="search"
+          id="recherche"
+          name="recherche"
+          placeholder="Rechercher"
+          required
+        /><br /><br />
+        <label for="universite">Université</label>
+        <input
+          type="text"
+          id="universite"
+          name="universite"
+          value="UADB-Bambey"
+          readonly
+        /><br /><br />
+        <label for="langue">Langues parlées</label><br />
+        <select id="langue" name="langue" multiple>
+          <option value="">-- Choisir --</option>
+          <option value="wolof">Wolof</option>
+          <option value="français">Français</option>
+          <option value="anglais">Anglais</option>
+          <option value="arabe">Arabe</option></select
+        ><br /><br />
+      </section>
+      <button type="submit" style="background-color: #2c3e50; color: white">
+        Soumettre l'inscription
+      </button>
+      <button type="reset" style="background-color: #2c3e50; color: white">
+        Réinitialiser
+      </button>
+    </form>
+  </body>
+</html>

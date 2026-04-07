@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Réseaux</title>
+  </head>
+  <body>
+    <h1>Les Réseaux Informatiques</h1>
+    <nav>
+      <a href="index.html" title="retour à l'accueil">Retour à l'Accueil</a>
+      <a href="ressources.html" title="ressources">Aller aux Ressources</a>
+      <a href="tableaux.html" title="tableaux">Aller aux tableaux</a>
+      <a href="formulaires.html" title="formulaires">Aller aux formulaires</a>
+      <a href="medias.html" title="medias">Aller aux medias</a>
+      <a href="index-semantique.html" title="index-semantique"
+        >Aler à index-semantique</a
+      >
+    </nav>
+    <!--cette section a pour id types-->
+    <section id="types">
+      <h2>Types de Réseaux</h2>
+      <ul>
+        <li>
+          <strong>LAN</strong><em> (Local Area Network)</em>
+          <ul>
+            <li>
+              Couvre une zone géographique limitée (bureau, bâtiment, campus)
+            </li>
+            <li>Débit élevé, généralement entre 100 Mbps et 10 Gbps</li>
+          </ul>
+        </li>
+        <li>
+          <strong>MAN</strong><em> (Metropolitan Area Network)</em>
+          <ul>
+            <li>
+              Couvre une ville ou agglomération (rayon de quelques km à ~50 km)
+            </li>
+            <li>
+              Utilisé par les opérateurs pour interconnecter plusieurs LAN d’une
+              même ville
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>WAN</strong><em> (Wide Area Network)</em>
+          <ul>
+            <li>
+              Couvre de très grandes distances (pays, continents, monde entier)
+            </li>
+            <li>
+              Débits plus faibles et latence plus élevée que le LAN, car les
+              données transitent sur de longues infrastructures
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+    <hr />
+    <section id="protocoles">
+      <h2>Les Protocoles</h2>
+      <p>
+        Les protocoles sont des ensembles de règles qui gouvernent la
+        communication entre les équipements d'un réseau. Parmi les protocoles de
+        routage,
+        <del>RIP (Routing Information Protocol)</del> est aujourd'hui considéré
+        comme obsolète en raison de ses limitations en termes de scalabilité et
+        de sécurité. Il a été largement remplacé par son successeur moderne,
+        <ins>OSPF (Open Shortest Path First)</ins>, bien plus performant et
+        adapté aux infrastructures réseaux actuelles. Pour vérifier la
+        connectivité entre deux équipements sur un réseau, on utilise par
+        exemple la commande :
+        <code>ping 192.168.1.1</code>
+      </p>
+      <ol type="A">
+        <li>
+          <strong>IP</strong><em> (Internet Protocol)</em>:Assure l’adressage et
+          le routage des paquets d’un réseau à un autre.
+        </li>
+        <li>
+          <strong>TCP</strong><em> (Transmission Control Protocol)</em>:Garantit
+          une transmission fiable et ordonnée des données entre deux hôtes (avec
+          accusé de réception).
+        </li>
+        <li>
+          <strong>HTTP/HTTPS</strong
+          ><em> (HyperText Transfer Protocol)</em>:Permet l’échange de pages web
+          entre un client et un serveur. HTTPS ajoute le chiffrement via
+          SSL/TLS.
+        </li>
+        <li>
+          <strong>DNS</strong><em> (Domain Name System)</em>:Traduit les noms de
+          domaine (ex: google.com) en adresses IP compréhensibles par les
+          machines.
+        </li>
+      </ol>
+    </section>
+    <section id="formules">
+      <h2>Formules Importantes</h2>
+      <p>
+        Dans le domaine des télécommunications, plusieurs grandeurs physiques
+        fondamentales permettent de caractériser un signal ou une transmission.
+        La <strong>fréquence</strong>, notée <strong>f</strong>, représente le
+        nombre d'oscillations par seconde d'un signal et s'exprime en Hertz
+        (Hz). Elle est liée à la période <strong>T</strong> par la relation :
+
+        <strong>f = 1 / T</strong> (en s<sup>-1</sup>) De même, le
+        <strong>débit binaire</strong> D<sub>b</sub> mesure la quantité
+        d'informations transmises par unité de temps, exprimé en bits par
+        seconde (b.s<sup>-1</sup>), et est donné par :
+
+        <strong>D<sub>b</sub> = V / T</strong>
+
+        où <strong>V</strong> est le volume de données en bits et
+        <strong>T</strong>
+        le temps en secondes. Ces deux formules sont essentielles pour analyser
+        et dimensionner tout système de communication numérique moderne.
+      </p>
+    </section>
+    <section id="glossaire">
+      <h2>Glossaire Réseau</h2>
+      <dl>
+        <dt><strong>Bande passante</strong></dt>
+        <dd>
+          Quantité maximale de données pouvant être transmises sur un réseau par
+          unité de temps, exprimée en bits/s (bps, Mbps, Gbps).
+        </dd>
+        <dt><strong>Latence</strong></dt>
+        <dd>
+          Temps de délai entre l’envoi d’un paquet et sa réception par le
+          destinataire, exprimée en millisecondes (ms).
+        </dd>
+        <dt><strong>Routeur</strong></dt>
+        <dd>
+          Équipement réseau qui interconnecte plusieurs réseaux et détermine le
+          meilleur chemin pour acheminer les paquets vers leur destination.
+        </dd>
+        <dt>
+          <strong>Pare-feu <em>(Firewall)</em></strong>
+        </dt>
+        <dd>
+          Système de sécurité qui filtre le trafic réseau entrant et sortant
+          selon des règles définies, afin de protéger un réseau contre les accès
+          non autorisés.
+        </dd>
+        <dt>
+          <strong>Adresse MAC <em>(Media Access Control)</em></strong>
+        </dt>
+        <dd>
+          Identifiant physique unique attribué à chaque carte réseau, utilisé
+          pour l’adressage au niveau de la couche liaison de données (couche 2
+          du modèle OSI).
+        </dd>
+        <!--terme avec deux définitions-->
+        <dt><strong>Protocole</strong></dt>
+        <dd>
+          Ensemble de règles et conventions qui définissent la manière dont les
+          données sont échangées entre deux équipements sur un réseau (ex : TCP,
+          HTTP, DNS).
+        </dd>
+        <dd>
+          Ensemble de règles ou de procédures à suivre dans un contexte formel
+          ou officiel (ex : protocole diplomatique, protocole médical).
+        </dd>
+      </dl>
+    </section>
+  </body>
+</html>

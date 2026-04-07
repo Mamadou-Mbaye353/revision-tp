@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page d'Accueil</title>
+  </head>
+  <body>
+    <h1>Le monde des Réseaux & Télécoms</h1>
+    <p>
+      Le monde des réseaux et des télécommunications constitue aujourd’hui
+      l’<strong>épine dorsale</strong> de notre société connectée. Des simples
+      échanges de messages aux transactions financières internationales, en
+      passant par la diffusion de contenus multimédias et la gestion des
+      infrastructures critiques, tout repose sur des
+      <em>systèmes de communication</em> toujours plus performants et plus
+      fiables. Porté par l’essor de la fibre optique, de la 5G, du cloud
+      computing et de l’Internet des objets, ce secteur en constante
+      <mark>évolution</mark> repousse sans cesse les frontières du possible,
+      reliant individus, entreprises et nations à une échelle planétaire.
+      Comprendre ces technologies, c’est saisir les rouages invisibles qui font
+      fonctionner le monde moderne.
+    </p>
+    <nav>
+      <a href="reseaux.html" title="réseaux">Aller aux Reseaux</a>
+      <a href="ressources.html" title="ressources">Aller aux Ressources</a>
+      <a href="tableaux.html" title="tableaux">Aller aux tableaux</a>
+      <a href="formulaires.html" title="formulaires">Aller aux formulaires</a>
+      <a href="medias.html" title="medias">Aller aux medias</a>
+      <a href="index-semantique.html" title="index-semantique"
+        >Aler à index-semantique</a
+      >
+      <a href="#definition" title="definition">Aller à la definition</a>
+      <a href="#contact" title="contact">Aller aux contact</a>
+      <a href="#etapes" title="etapes">Aller aux etapes</a>
+    </nav>
+    <!--cette section a pour id definition-->
+    <section id="definition">
+      <h2>Qu'est-ce qu'un Réseau ?</h2>
+      <p>
+        Un réseau est un ensemble d’équipements interconnectés — ordinateurs,
+        serveurs, routeurs, commutateurs — capables d’échanger des informations
+        entre eux grâce à des supports de transmission filaires ou sans fil.<br />
+        Son rôle fondamental est de permettre le partage de ressources et la
+        communication entre différents utilisateurs ou systèmes, qu’ils soient
+        proches ou séparés par des milliers de kilomètres. L’une des notions
+        clés pour mesurer l’efficacité d’un réseau est le
+        <strong>débit</strong>, qui représente la quantité de données transmises
+        par unité de temps. Il est donné par la formule : D = V / T où D est le
+        débit (exprimé en bits.s<sup>-1</sup>), V est le volume de données
+        échangées (en bits), et T est le temps nécessaire à leur transmission
+        (en secondes). Plus le débit est élevé, plus le réseau est rapide et
+        performant, ce qui est un critère essentiel dans la conception et
+        l’évaluation de toute infrastructure réseau moderne.
+      </p>
+      <ul>
+        <li>
+          <strong>Routeur:</strong>Relie plusieurs réseaux entre eux et dirige
+          les paquets vers leur destination via les adresses IP (couche 3).
+        </li>
+        <li>
+          <strong>Switch:</strong>Connecte les machines d’un même réseau local
+          et transmet les données uniquement au bon destinataire via les
+          adresses MAC (couche 2).
+        </li>
+        <li>
+          <strong>Hub:</strong>Comme un switch, mais diffuse les données à tous
+          les ports sans distinction (couche 1). Obsolète.
+        </li>
+        <li>
+          <strong>Pare-feu:</strong>Filtre le trafic réseau selon des règles
+          pour protéger le réseau des accès non autorisés.
+        </li>
+      </ul>
+    </section>
+    <hr />
+    <section id="citation">
+      <h2>Citation Inspirante</h2>
+      <blockquote>
+        <p>
+          "La connaissance s’acquiert par l’expérience, tout le reste n’est que
+          de l’information. Ce n’est pas tant ce que nous savons qui compte,
+          mais ce que nous faisons de ce que nous savons. Car le véritable
+          savoir ne réside pas dans l’accumulation des faits, mais dans la
+          capacité à les relier, à les comprendre et à les transformer en
+          actions qui éclairent le chemin de ceux qui nous suivent."
+        </p>
+        <footer>— Albert Einstein</footer>
+      </blockquote>
+      <q>Le savoir est la seule richesse qui s'accroit quand on la partage</q>
+      <cite>Socrate</cite>
+    </section>
+    <section id="contact">
+      <h2>Me contacter</h2>
+      <p>
+        Pour toute question ou collaboration, n'hésiter pas à me contacter à
+        l'adresse suivante : <code>mamadou@telecoms.com</code>
+      </p>
+      <a
+        href="https://www.linkedin.com"
+        target="_blank"
+        title="Visiter linkedIn"
+        >Aller à linkedIn</a
+      >
+      <a href="mailto:mamadou@mail.com" title="Visiter mailto"
+        >Aller à mailto</a
+      >
+      <small><footer>&copy; 2024 Mamadou Mbaye</footer></small>
+    </section>
+    <section id="etapes">
+      <h2>Comment fonctionne une connexion ?</h2>
+      <!--liste ordonnée avec type de numérotation "i"-->
+      <ol type="i">
+        <li>
+          <strong>Création:</strong>L’application génère des données (ex. une
+          requête HTTP). Elles sont découpées en paquets et encapsulées avec les
+          en-têtes nécessaires (IP source/destination, port, etc.).
+        </li>
+        <li>
+          <strong>Transmission locale:</strong>Le paquet part de ta machine vers
+          le switch de ton réseau local, qui l’achemine vers le routeur via
+          l’adresse MAC.
+        </li>
+        <li>
+          <strong>Routage:</strong>Le routeur examine l’adresse IP de
+          destination et choisit le meilleur chemin pour faire transiter le
+          paquet vers le bon réseau (potentiellement via plusieurs routeurs).
+        </li>
+        <li>
+          <strong>Filtrage:</strong>Le paquet passe par un pare-feu qui vérifie
+          s’il respecte les règles de sécurité. S’il est autorisé, il continue
+          son chemin ; sinon, il est bloqué.
+        </li>
+        <li>
+          <strong>Réception:</strong> Le paquet arrive à la machine de
+          destination, est désencapsulé couche par couche, et les données sont
+          reconstituées puis transmises à l’application concernée.
+        </li>
+      </ol>
+    </section>
+  </body>
+</html>

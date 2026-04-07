@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Médias & Image</title>
+    <style>
+      figure {
+        display: block;
+        margin: 15px auto; /* auto = centrage horizontal */
+        text-align: center; /* centre la légende aussi */
+      }
+      figure img {
+        border-radius: 15px; /* coins arrondis */
+        border: 1px solid #1a4a7a;
+      }
+      figure video {
+        border-radius: 15px; /* coins arrondis */
+        border: none;
+      }
+      iframe {
+        display: block;
+        margin: 15px auto; /* auto = centrage horizontal */
+        border-radius: 15px; /* coins arrondis */
+        border: 1px solid #1a4a7a;
+      }
+      section {
+        background-color: #dce8f5;
+        border-radius: 10px;
+        padding: 20px;
+      }
+      h2,
+      p {
+        display: block;
+        margin: 15px auto; /* auto = centrage horizontal */
+        text-align: center; /* centre la légende aussi */
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Galerie Multimédia-Réseaux & Télécoms</h1>
+    <nav>
+      <a href="index.html" title="retour à l'accueil">Retour à l'accueil</a>
+      <a href="reseaux.html" title="retour aux réseaux">Retour aux réseaux</a>
+      <a href="ressources.html" title="retour aux ressources"
+        >Retour aux ressources</a
+      >
+      <a href="tableaux.html" title="retour aux tableaux"
+        >Retour aux tableaux</a
+      >
+      <a href="formulaires.html" title="retour aux formulaires"
+        >Retour aux formulaires</a
+      >
+      <a href="index-semantique.html" title="index-semantique"
+        >Aler à index-semantique</a
+      >
+    </nav>
+    <section id="galerie-images">
+      <h2>Galerie d'Images</h2>
+      <figure>
+        <img
+          src="images/reseau-lan.jpeg"
+          alt="Schéma d'un réseau local"
+          width="400"
+          title="Schéma d'un réseau local"
+          loading="lazy"
+        />
+        <figcaption>Figure 1 : Schéma d'un réseau local (LAN)</figcaption>
+      </figure>
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1516044734145-07ca8eef8731?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="photo d'un point d'accés"
+          width="400"
+          loading="lazy"
+        />
+        <figcaption>Figure 2 : Schéma d'un point d'accés</figcaption>
+      </figure>
+      <figure>
+        <a href="reseaux.html" target="_blank"
+          ><img
+            src="images/retour-reseau.jpeg"
+            alt="Retour aux reseaux"
+            width="400"
+            loading="lazy"
+        /></a>
+        <figcaption>Figure 3 : Retour vers réseaux</figcaption>
+      </figure>
+      <figure>
+        <a href="images/Acces-point.jpeg" target="_blank"
+          ><img
+            src="images/Acces-point.jpeg"
+            alt="Aller aux meme photo"
+            width="400"
+            loading="lazy"
+        /></a>
+        <figcaption>Figure 4 : Aller aux meme photo</figcaption>
+      </figure>
+    </section>
+    <section id="audio-section">
+      <h2>Ressources Audio</h2>
+      <p>
+        Cet enregistrement audio représente l’un des œuvres écrites de Cheikh
+        Ahmadou Bamba, figure spirituelle et intellectuelle majeure du Sénégal
+        et fondateur du mouridisme.
+      </p>
+      <figure>
+        <audio controls>
+          <source src="audio/MAFATIHOUL-DJINANE-WKSM.mp3" type="audio/mpeg" />
+          <source src="audio/MAFATIHOUL-DJINANE-WKSM.ogg" type="audio/ogg" />
+          Votre navigateur ne supporte pas l'audio HTML5.
+        </audio>
+        <figcaption>MAFATIHOUL DJINANE WKSM</figcaption>
+      </figure>
+      <figure>
+        <audio controls loop muted>
+          <source
+            src="audio/Yaa-Moukrima-Dayfi-S-Cisse--Ramadan-1447h-2026.mp3"
+            type="audio/mpeg"
+          />
+          <source
+            src="audio/Yaa-Moukrima-Dayfi-S-Cisse--Ramadan-1447h-2026.ogg"
+            type="audio/ogg"
+          />
+          Votre navigateur ne supporte pas l'audio HTML5.
+        </audio>
+        <figcaption>Yaa Moukrima Dayfi S Cisse- Ramadan 1447h-2026</figcaption>
+      </figure>
+    </section>
+    <section id="video-section">
+      <h2>Ressources Vidéo</h2>
+      <figure>
+        <video width="640" height="360" controls poster="images/rassoul.jpeg">
+          <source src="video/micro-rassoul.mp4" type="video/mp4" />
+          <source src="video/micro-rassoul.webm" type="video/webm" />
+          Votre navigateur ne supporte pas la vidéo HTML5
+        </video>
+        <figcaption>Micro de Rassoul</figcaption>
+      </figure>
+      <figure>
+        <video width="640" height="360" controls autoplay muted loop>
+          <source src="video/kourel-1-ND.mp4" type="video/mp4" />
+          <source src="video/kourel-1-ND.webm" type="video/webm" />
+          Votre navigateur ne supporte pas la vidéo HTML5
+        </video>
+        <figcaption>Kourel 1 DND</figcaption>
+      </figure>
+    </section>
+    <section id="iframe-section">
+      <h2>Vidéos en Ligne</h2>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/3wpgq8UkG3Q?si=7_0ZEIIVjV7NIMCn"
+        title="Cour sur les réseaux Informatiques"
+        loading="lazy"
+        allowfullscreen
+      >
+      </iframe>
+      <iframe
+        width="600"
+        height="400"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124017.55643023538!2d-17.4676861!3d14.7166547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172f5b3c5bb71%3A0xb179e92f3dcb0f55!2sDakar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2ssn!4v1680000000000"
+        title="Carte de Dakar, Sénégal"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      >
+      </iframe>
+    </section>
+  </body>
+</html>
